@@ -10,7 +10,7 @@
     "test": "vitest",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "echo": "echo 'hello world'"
+    "echo": "echo"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.0.7",
